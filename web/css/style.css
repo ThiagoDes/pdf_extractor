@@ -1,0 +1,133 @@
+/* Fonte padrão */
+body {
+  font-family: 'Roboto', sans-serif;
+  background: #f0f2f5;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+/* Container central */
+.container {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Card centralizado */
+.card {
+  background: #fff;
+  padding: 30px 40px;
+  border-radius: 12px;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+  text-align: center;
+  width: 400px;
+  max-width: 90%;
+}
+
+/* Títulos */
+.card h1 {
+  margin-bottom: 20px;
+  font-size: 24px;
+}
+
+/* Input file escondido */
+input[type="file"] {
+  display: none;
+}
+
+/* Label estilizado */
+.file-label {
+  display: inline-block;
+  background-color: #007bff;
+  color: white;
+  padding: 12px 25px;
+  border-radius: 8px;
+  cursor: pointer;
+  margin-bottom: 10px;
+  transition: background 0.3s;
+  width: 150px;
+}
+.file-label:hover {
+  background-color: #0056b3;
+}
+
+/* Botão enviar */
+button {
+  background-color: #28a745;
+  color: white;
+  border: none;
+  padding: 12px 25px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.3s, transform 0.2s;
+  margin-left: 10px;
+  width: 150px;
+}
+button:hover {
+  background-color: #1e7e34;
+  transform: translateY(-2px);
+}
+
+/* Loader */
+#loader {
+  border: 5px solid #f3f3f3;
+  border-top: 5px solid #007bff;
+  border-radius: 50%;
+  width: 40px;
+  height: 40px;
+  animation: spin 1s linear infinite;
+  margin: 20px auto;
+  display: none;
+}
+
+@keyframes spin {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+
+/* Resultado */
+#resultado {
+  white-space: pre-wrap;
+  text-align: left;
+  margin-top: 20px;
+  background: #f9f9f9;
+  padding: 15px;
+  border-radius: 8px;
+  max-height: 500px; /* maior */
+  overflow-y: auto;
+  font-size: 14px;
+}
+
+/* Botões de salvar */
+#saveButtons {
+  margin-top: 20px;
+  display: flex;
+  justify-content: space-around;
+}
+#saveButtons.hidden {
+  display: none;
+}
+#saveButtons button {
+  width: 150px;
+  padding: 12px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  transition: transform 0.2s;
+}
+#saveButtons button:hover {
+  transform: translateY(-2px);
+}
+#saveButtons button:nth-child(1) { background-color: #17a2b8; color: #fff; }
+#saveButtons button:nth-child(2) { background-color: #ffc107; color: #fff; }
+
+/* Rodapé */
+footer {
+  margin-top: 20px;
+  color: #555;
+  font-size: 14px;
+}
